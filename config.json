@@ -1,0 +1,8 @@
+{
+  "threshold": 5,
+  "window_minutes": 10,
+  "allowlist": ["192.168.1.0/24"],
+  "alert_file": "alerts.jsonl",
+  "cooldown_minutes": 60,
+  "poll_seconds": 2
+}
